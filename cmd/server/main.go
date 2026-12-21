@@ -13,6 +13,11 @@ import (
 	"catalog/internal/httpapi"
 )
 
+// main starts catalog-poc.
+//
+//	@title		catalog-poc
+//	@version	1.0
+//	@BasePath	/
 func main() {
 	logger := slog.New(slog.NewJSONHandler(os.Stdout, nil))
 	if err := run(logger); err != nil {

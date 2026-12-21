@@ -1,0 +1,320 @@
+{
+    "swagger": "2.0",
+    "info": {
+        "title": "catalog-poc",
+        "contact": {},
+        "version": "1.0"
+    },
+    "basePath": "/",
+    "paths": {
+        "/": {
+            "get": {
+                "description": "Returns a count and a summary of every product in the catalog, ordered by ID. Each price is the unit price after discount, computed in RON bani with integer division that rounds down. It is then converted to RON, divided by 100 and rounded half away from zero to 2 decimals. in_stock is true when stock is above 0.",
+                "produces": [
+                    "application/json"
+                ],
+                "tags": [
+                    "products"
+                ],
+                "summary": "Returns the list of all catalog products",
+                "responses": {
+                    "200": {
+                        "description": "Always returned with the JSON list of products. An empty catalog gives count 0 and an empty products array.",
+                        "schema": {
+                            "$ref": "#/definitions/httpapi.IndexResponse"
+                        }
+                    }
+                }
+            }
+        },
+        "/healthz": {
+            "get": {
+                "description": "Returns HTTP 200 with a JSON body {\"status\":\"ok\"}. The handler reads no request input and does not touch the catalog store. No calculation, conversion or rounding happens. The response has Content-Type application/json; charset=utf-8.",
+                "produces": [
+                    "application/json"
+                ],
+                "tags": [
+                    "health"
+                ],
+                "summary": "Returns a static health status",
+                "responses": {
+                    "200": {
+                        "description": "Always returned when the handler runs. The body is a HealthResponse with status set to 'ok'.",
+                        "schema": {
+                            "$ref": "#/definitions/httpapi.HealthResponse"
+                        }
+                    }
+                }
+            }
+        },
+        "/products/{id}": {
+            "get": {
+                "description": "Returns the catalog product with its unit price, total for the requested quantity, stock and availability (stock \u003e= qty). Prices are kept in RON bani; the unit price is the list price minus the discount, rounded down by integer division. The total is computed in bani as unit price times qty, and only then converted. Each amount is converted separately by Convert with fixed rates and rounded half away from zero, to 2 decimals for RON and EUR and to 0 for HUF. When the product is discounted, the converted list price and discount percent are also included.",
+                "produces": [
+                    "application/json"
+                ],
+                "tags": [
+                    "products"
+                ],
+                "summary": "Returns one product with prices converted for a quantity",
+                "parameters": [
+                    {
+                        "minimum": 1,
+                        "type": "integer",
+                        "description": "Product ID. If it is not an integer or is below 1, the handler returns 400 invalid_id.",
+                        "name": "id",
+                        "in": "path",
+                        "required": true
+                    },
+                    {
+                        "enum": [
+                            "RON",
+                            "EUR",
+                            "HUF"
+                        ],
+                        "type": "string",
+                        "default": "RON",
+                        "description": "Currency for all returned amounts. Letter case does not matter and surrounding whitespace is trimmed. An empty value means RON. Any other value returns 400 invalid_currency.",
+                        "name": "currency",
+                        "in": "query"
+                    },
+                    {
+                        "maximum": 10,
+                        "minimum": 1,
+                        "type": "integer",
+                        "default": 1,
+                        "description": "Quantity used for the total and the availability check. An empty value means 1. A non-integer or out-of-range value returns 400 invalid_qty.",
+                        "name": "qty",
+                        "in": "query"
+                    }
+                ],
+                "responses": {
+                    "200": {
+                        "description": "Product found. The body is a ProductResponse.",
+                        "schema": {
+                            "allOf": [
+                                {
+                                    "$ref": "#/definitions/httpapi.ProductResponse"
+                                },
+                                {
+                                    "type": "object",
+                                    "properties": {
+                                        "specs": {
+                                            "type": "object"
+                                        }
+                                    }
+                                }
+                            ]
+                        }
+                    },
+                    "400": {
+                        "description": "Invalid id, unsupported currency, or qty that is not an integer from 1 to 10. Error codes: invalid_id, invalid_currency, invalid_qty.",
+                        "schema": {
+                            "$ref": "#/definitions/httpapi.ErrorResponse"
+                        }
+                    },
+                    "404": {
+                        "description": "No product in the store has this id. Error codes: product_not_found.",
+                        "schema": {
+                            "$ref": "#/definitions/httpapi.ErrorResponse"
+                        }
+                    },
+                    "500": {
+                        "description": "The store returned an error other than ErrNotFound. Error codes: internal.",
+                        "schema": {
+                            "$ref": "#/definitions/httpapi.ErrorResponse"
+                        }
+                    }
+                },
+                "x-variants-specs": {
+                    "catalog.ApparelSpecs": [
+                        "sizes",
+                        "color",
+                        "material"
+                    ],
+                    "catalog.BookSpecs": [
+                        "author",
+                        "pages",
+                        "isbn",
+                        "language",
+                        "format"
+                    ],
+                    "catalog.LaptopSpecs": [
+                        "brand",
+                        "cpu",
+                        "ram_gb",
+                        "storage_gb",
+                        "screen_inches",
+                        "warranty_months"
+                    ]
+                }
+            }
+        }
+    },
+    "definitions": {
+        "httpapi.ErrorBody": {
+            "type": "object",
+            "required": [
+                "code",
+                "message"
+            ],
+            "properties": {
+                "code": {
+                    "type": "string"
+                },
+                "message": {
+                    "type": "string"
+                }
+            }
+        },
+        "httpapi.ErrorResponse": {
+            "type": "object",
+            "required": [
+                "error"
+            ],
+            "properties": {
+                "error": {
+                    "$ref": "#/definitions/httpapi.ErrorBody"
+                }
+            }
+        },
+        "httpapi.HealthResponse": {
+            "type": "object",
+            "required": [
+                "status"
+            ],
+            "properties": {
+                "status": {
+                    "type": "string"
+                }
+            }
+        },
+        "httpapi.IndexResponse": {
+            "type": "object",
+            "required": [
+                "count",
+                "products"
+            ],
+            "properties": {
+                "count": {
+                    "type": "integer"
+                },
+                "products": {
+                    "type": "array",
+                    "items": {
+                        "$ref": "#/definitions/httpapi.ProductSummary"
+                    }
+                }
+            }
+        },
+        "httpapi.Money": {
+            "type": "object",
+            "required": [
+                "amount",
+                "currency"
+            ],
+            "properties": {
+                "amount": {
+                    "type": "number"
+                },
+                "currency": {
+                    "type": "string"
+                }
+            }
+        },
+        "httpapi.ProductResponse": {
+            "type": "object",
+            "required": [
+                "available",
+                "category",
+                "description",
+                "id",
+                "name",
+                "quantity",
+                "rating",
+                "slug",
+                "specs",
+                "stock",
+                "total",
+                "unit_price"
+            ],
+            "properties": {
+                "available": {
+                    "type": "boolean"
+                },
+                "category": {
+                    "type": "string"
+                },
+                "description": {
+                    "type": "string"
+                },
+                "discount_percent": {
+                    "type": "integer"
+                },
+                "id": {
+                    "type": "integer"
+                },
+                "list_price": {
+                    "$ref": "#/definitions/httpapi.Money"
+                },
+                "name": {
+                    "type": "string"
+                },
+                "quantity": {
+                    "type": "integer"
+                },
+                "rating": {
+                    "type": "number"
+                },
+                "slug": {
+                    "type": "string"
+                },
+                "specs": {},
+                "stock": {
+                    "type": "integer"
+                },
+                "total": {
+                    "$ref": "#/definitions/httpapi.Money"
+                },
+                "unit_price": {
+                    "$ref": "#/definitions/httpapi.Money"
+                }
+            }
+        },
+        "httpapi.ProductSummary": {
+            "type": "object",
+            "required": [
+                "category",
+                "id",
+                "in_stock",
+                "name",
+                "price",
+                "slug",
+                "url"
+            ],
+            "properties": {
+                "category": {
+                    "type": "string"
+                },
+                "id": {
+                    "type": "integer"
+                },
+                "in_stock": {
+                    "type": "boolean"
+                },
+                "name": {
+                    "type": "string"
+                },
+                "price": {
+                    "$ref": "#/definitions/httpapi.Money"
+                },
+                "slug": {
+                    "type": "string"
+                },
+                "url": {
+                    "type": "string"
+                }
+            }
+        }
+    }
+}

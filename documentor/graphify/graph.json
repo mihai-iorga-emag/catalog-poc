@@ -1,0 +1,1852 @@
+{
+"directed": true,
+"nodes": [
+{
+"id": "catalog_apparelspecs",
+"label": "ApparelSpecs",
+"source_file": "internal/catalog/product.go",
+"source_location": "L54",
+"community": 1
+},
+{
+"id": "catalog_bookspecs",
+"label": "BookSpecs",
+"source_file": "internal/catalog/product.go",
+"source_location": "L46",
+"community": 1
+},
+{
+"id": "catalog_category",
+"label": "Category",
+"source_file": "internal/catalog/product.go",
+"source_location": "L4",
+"community": 1
+},
+{
+"id": "catalog_currency",
+"label": "Currency",
+"source_file": "internal/catalog/pricing.go",
+"source_location": "L9",
+"community": 2
+},
+{
+"id": "catalog_laptopspecs",
+"label": "LaptopSpecs",
+"source_file": "internal/catalog/product.go",
+"source_location": "L37",
+"community": 1
+},
+{
+"id": "catalog_product",
+"label": "Product",
+"source_file": "internal/catalog/product.go",
+"source_location": "L15",
+"community": 1
+},
+{
+"id": "catalog_product_unitprice",
+"label": ".UnitPrice()",
+"source_file": "internal/catalog/product.go",
+"source_location": "L30",
+"community": 2
+},
+{
+"id": "catalog_store",
+"label": "Store",
+"source_file": "internal/catalog/store.go",
+"source_location": "L13",
+"community": 1
+},
+{
+"id": "catalog_store_get",
+"label": ".Get()",
+"source_file": "internal/catalog/store.go",
+"source_location": "L28",
+"community": 1
+},
+{
+"id": "catalog_store_list",
+"label": ".List()",
+"source_file": "internal/catalog/store.go",
+"source_location": "L24",
+"community": 1
+},
+{
+"id": "cmd_server_main",
+"label": "main.go",
+"source_file": "cmd/server/main.go",
+"source_location": "L1",
+"community": 0
+},
+{
+"id": "cmd_server_main_envor",
+"label": "envOr()",
+"source_file": "cmd/server/main.go",
+"source_location": "L58",
+"community": 0
+},
+{
+"id": "cmd_server_main_main",
+"label": "main()",
+"source_file": "cmd/server/main.go",
+"source_location": "L16",
+"community": 0
+},
+{
+"id": "cmd_server_main_run",
+"label": "run()",
+"source_file": "cmd/server/main.go",
+"source_location": "L24",
+"community": 0
+},
+{
+"id": "go_pkg_catalog_internal_catalog",
+"label": "go_pkg_catalog_internal_catalog",
+"source_file": "",
+"community": 0
+},
+{
+"id": "go_pkg_catalog_internal_httpapi",
+"label": "go_pkg_catalog_internal_httpapi",
+"source_file": "",
+"community": 0
+},
+{
+"id": "go_pkg_cmp",
+"label": "go_pkg_cmp",
+"source_file": "",
+"community": 1
+},
+{
+"id": "go_pkg_context",
+"label": "go_pkg_context",
+"source_file": "",
+"community": 0
+},
+{
+"id": "go_pkg_encoding_json",
+"label": "go_pkg_encoding_json",
+"source_file": "",
+"community": 5
+},
+{
+"id": "go_pkg_errors",
+"label": "go_pkg_errors",
+"source_file": "",
+"community": 1
+},
+{
+"id": "go_pkg_fmt",
+"label": "go_pkg_fmt",
+"source_file": "",
+"community": 2
+},
+{
+"id": "go_pkg_io",
+"label": "go_pkg_io",
+"source_file": "",
+"community": 4
+},
+{
+"id": "go_pkg_log_slog",
+"label": "go_pkg_log_slog",
+"source_file": "",
+"community": 0
+},
+{
+"id": "go_pkg_math",
+"label": "go_pkg_math",
+"source_file": "",
+"community": 2
+},
+{
+"id": "go_pkg_net_http",
+"label": "go_pkg_net_http",
+"source_file": "",
+"community": 0
+},
+{
+"id": "go_pkg_net_http_httptest",
+"label": "go_pkg_net_http_httptest",
+"source_file": "",
+"community": 4
+},
+{
+"id": "go_pkg_os",
+"label": "go_pkg_os",
+"source_file": "",
+"community": 0
+},
+{
+"id": "go_pkg_os_signal",
+"label": "go_pkg_os_signal",
+"source_file": "",
+"community": 0
+},
+{
+"id": "go_pkg_runtime_debug",
+"label": "go_pkg_runtime_debug",
+"source_file": "",
+"community": 0
+},
+{
+"id": "go_pkg_slices",
+"label": "go_pkg_slices",
+"source_file": "",
+"community": 1
+},
+{
+"id": "go_pkg_strconv",
+"label": "go_pkg_strconv",
+"source_file": "",
+"community": 0
+},
+{
+"id": "go_pkg_strings",
+"label": "go_pkg_strings",
+"source_file": "",
+"community": 2
+},
+{
+"id": "go_pkg_syscall",
+"label": "go_pkg_syscall",
+"source_file": "",
+"community": 0
+},
+{
+"id": "go_pkg_testing",
+"label": "go_pkg_testing",
+"source_file": "",
+"community": 2
+},
+{
+"id": "go_pkg_time",
+"label": "go_pkg_time",
+"source_file": "",
+"community": 0
+},
+{
+"id": "go_type_catalog_internal_catalog_currency",
+"label": "catalog/internal/catalog.Currency",
+"source_file": "",
+"source_location": "",
+"community": 3
+},
+{
+"id": "go_type_catalog_internal_catalog_store",
+"label": "catalog/internal/catalog.Store",
+"source_file": "",
+"source_location": "",
+"community": 6
+},
+{
+"id": "go_type_log_slog_logger",
+"label": "log/slog.Logger",
+"source_file": "",
+"source_location": "",
+"community": 6
+},
+{
+"id": "go_type_net_http_handler",
+"label": "net/http.Handler",
+"source_file": "",
+"source_location": "",
+"community": 6
+},
+{
+"id": "go_type_net_http_httptest_server",
+"label": "net/http/httptest.Server",
+"source_file": "",
+"source_location": "",
+"community": 4
+},
+{
+"id": "go_type_net_http_request",
+"label": "net/http.Request",
+"source_file": "",
+"source_location": "",
+"community": 3
+},
+{
+"id": "go_type_net_http_responsewriter",
+"label": "net/http.ResponseWriter",
+"source_file": "",
+"source_location": "",
+"community": 3
+},
+{
+"id": "go_type_testing_t",
+"label": "testing.T",
+"source_file": "",
+"source_location": "",
+"community": 4
+},
+{
+"id": "httpapi_errorbody",
+"label": "ErrorBody",
+"source_file": "internal/httpapi/responses.go",
+"source_location": "L53",
+"community": 5
+},
+{
+"id": "httpapi_errorresponse",
+"label": "ErrorResponse",
+"source_file": "internal/httpapi/responses.go",
+"source_location": "L49",
+"community": 5
+},
+{
+"id": "httpapi_handlers",
+"label": "handlers",
+"source_file": "internal/httpapi/handlers.go",
+"source_location": "L17",
+"community": 3
+},
+{
+"id": "httpapi_handlers_healthz",
+"label": ".healthz()",
+"source_file": "internal/httpapi/handlers.go",
+"source_location": "L103",
+"community": 3
+},
+{
+"id": "httpapi_handlers_index",
+"label": ".index()",
+"source_file": "internal/httpapi/handlers.go",
+"source_location": "L25",
+"community": 3
+},
+{
+"id": "httpapi_handlers_product",
+"label": ".product()",
+"source_file": "internal/httpapi/handlers.go",
+"source_location": "L45",
+"community": 3
+},
+{
+"id": "httpapi_healthresponse",
+"label": "HealthResponse",
+"source_file": "internal/httpapi/responses.go",
+"source_location": "L45",
+"community": 5
+},
+{
+"id": "httpapi_indexresponse",
+"label": "IndexResponse",
+"source_file": "internal/httpapi/responses.go",
+"source_location": "L23",
+"community": 5
+},
+{
+"id": "httpapi_money",
+"label": "Money",
+"source_file": "internal/httpapi/responses.go",
+"source_location": "L8",
+"community": 5
+},
+{
+"id": "httpapi_productresponse",
+"label": "ProductResponse",
+"source_file": "internal/httpapi/responses.go",
+"source_location": "L28",
+"community": 5
+},
+{
+"id": "httpapi_productsummary",
+"label": "ProductSummary",
+"source_file": "internal/httpapi/responses.go",
+"source_location": "L13",
+"community": 5
+},
+{
+"id": "httpapi_statusrecorder",
+"label": "statusRecorder",
+"source_file": "internal/httpapi/middleware.go",
+"source_location": "L10",
+"community": 3
+},
+{
+"id": "httpapi_statusrecorder_unwrap",
+"label": ".Unwrap()",
+"source_file": "internal/httpapi/middleware.go",
+"source_location": "L20",
+"community": 3
+},
+{
+"id": "httpapi_statusrecorder_writeheader",
+"label": ".WriteHeader()",
+"source_file": "internal/httpapi/middleware.go",
+"source_location": "L15",
+"community": 3
+},
+{
+"id": "internal_catalog_pricing",
+"label": "pricing.go",
+"source_file": "internal/catalog/pricing.go",
+"source_location": "L1",
+"community": 2
+},
+{
+"id": "internal_catalog_pricing_convert",
+"label": "Convert()",
+"source_file": "internal/catalog/pricing.go",
+"source_location": "L43",
+"community": 2
+},
+{
+"id": "internal_catalog_pricing_parsecurrency",
+"label": "ParseCurrency()",
+"source_file": "internal/catalog/pricing.go",
+"source_location": "L33",
+"community": 2
+},
+{
+"id": "internal_catalog_pricing_test",
+"label": "pricing_test.go",
+"source_file": "internal/catalog/pricing_test.go",
+"source_location": "L1",
+"community": 2
+},
+{
+"id": "internal_catalog_pricing_test_testconvert",
+"label": "TestConvert()",
+"source_file": "internal/catalog/pricing_test.go",
+"source_location": "L20",
+"community": 2
+},
+{
+"id": "internal_catalog_pricing_test_testparsecurrency",
+"label": "TestParseCurrency()",
+"source_file": "internal/catalog/pricing_test.go",
+"source_location": "L38",
+"community": 2
+},
+{
+"id": "internal_catalog_pricing_test_testunitpriceroundsdiscountdown",
+"label": "TestUnitPriceRoundsDiscountDown()",
+"source_file": "internal/catalog/pricing_test.go",
+"source_location": "L5",
+"community": 2
+},
+{
+"id": "internal_catalog_pricing_test_testunitpricewithoutdiscount",
+"label": "TestUnitPriceWithoutDiscount()",
+"source_file": "internal/catalog/pricing_test.go",
+"source_location": "L13",
+"community": 2
+},
+{
+"id": "internal_catalog_product",
+"label": "product.go",
+"source_file": "internal/catalog/product.go",
+"source_location": "L1",
+"community": 1
+},
+{
+"id": "internal_catalog_store",
+"label": "store.go",
+"source_file": "internal/catalog/store.go",
+"source_location": "L1",
+"community": 1
+},
+{
+"id": "internal_catalog_store_newstore",
+"label": "NewStore()",
+"source_file": "internal/catalog/store.go",
+"source_location": "L17",
+"community": 1
+},
+{
+"id": "internal_catalog_store_seedproducts",
+"label": "SeedProducts()",
+"source_file": "internal/catalog/store.go",
+"source_location": "L38",
+"community": 1
+},
+{
+"id": "internal_httpapi_handlers",
+"label": "handlers.go",
+"source_file": "internal/httpapi/handlers.go",
+"source_location": "L1",
+"community": 0
+},
+{
+"id": "internal_httpapi_handlers_money",
+"label": "money()",
+"source_file": "internal/httpapi/handlers.go",
+"source_location": "L21",
+"community": 3
+},
+{
+"id": "internal_httpapi_handlers_test",
+"label": "handlers_test.go",
+"source_file": "internal/httpapi/handlers_test.go",
+"source_location": "L1",
+"community": 4
+},
+{
+"id": "internal_httpapi_handlers_test_getjson",
+"label": "getJSON()",
+"source_file": "internal/httpapi/handlers_test.go",
+"source_location": "L22",
+"community": 4
+},
+{
+"id": "internal_httpapi_handlers_test_newtestserver",
+"label": "newTestServer()",
+"source_file": "internal/httpapi/handlers_test.go",
+"source_location": "L14",
+"community": 4
+},
+{
+"id": "internal_httpapi_handlers_test_testindex",
+"label": "TestIndex()",
+"source_file": "internal/httpapi/handlers_test.go",
+"source_location": "L39",
+"community": 4
+},
+{
+"id": "internal_httpapi_handlers_test_testproduct",
+"label": "TestProduct()",
+"source_file": "internal/httpapi/handlers_test.go",
+"source_location": "L56",
+"community": 4
+},
+{
+"id": "internal_httpapi_handlers_test_testproducterrors",
+"label": "TestProductErrors()",
+"source_file": "internal/httpapi/handlers_test.go",
+"source_location": "L102",
+"community": 4
+},
+{
+"id": "internal_httpapi_handlers_test_testrouting",
+"label": "TestRouting()",
+"source_file": "internal/httpapi/handlers_test.go",
+"source_location": "L130",
+"community": 4
+},
+{
+"id": "internal_httpapi_middleware",
+"label": "middleware.go",
+"source_file": "internal/httpapi/middleware.go",
+"source_location": "L1",
+"community": 0
+},
+{
+"id": "internal_httpapi_middleware_logrequests",
+"label": "logRequests()",
+"source_file": "internal/httpapi/middleware.go",
+"source_location": "L27",
+"community": 6
+},
+{
+"id": "internal_httpapi_middleware_recoverpanics",
+"label": "recoverPanics()",
+"source_file": "internal/httpapi/middleware.go",
+"source_location": "L41",
+"community": 6
+},
+{
+"id": "internal_httpapi_responses",
+"label": "responses.go",
+"source_file": "internal/httpapi/responses.go",
+"source_location": "L1",
+"community": 5
+},
+{
+"id": "internal_httpapi_responses_writeerror",
+"label": "writeError()",
+"source_file": "internal/httpapi/responses.go",
+"source_location": "L65",
+"community": 3
+},
+{
+"id": "internal_httpapi_responses_writejson",
+"label": "writeJSON()",
+"source_file": "internal/httpapi/responses.go",
+"source_location": "L58",
+"community": 3
+},
+{
+"id": "internal_httpapi_router",
+"label": "router.go",
+"source_file": "internal/httpapi/router.go",
+"source_location": "L1",
+"community": 0
+},
+{
+"id": "internal_httpapi_router_newrouter",
+"label": "NewRouter()",
+"source_file": "internal/httpapi/router.go",
+"source_location": "L11",
+"community": 6
+}
+],
+"links": [
+{
+"source": "catalog_product",
+"target": "catalog_category",
+"relation": "references",
+"confidence": "EXTRACTED",
+"source_file": "internal/catalog/product.go",
+"source_location": "L20"
+},
+{
+"source": "catalog_product",
+"target": "catalog_product_unitprice",
+"relation": "method",
+"confidence": "EXTRACTED",
+"source_file": "internal/catalog/product.go",
+"source_location": "L30"
+},
+{
+"source": "catalog_store",
+"target": "catalog_product",
+"relation": "references",
+"confidence": "EXTRACTED",
+"source_file": "internal/catalog/store.go",
+"source_location": "L14"
+},
+{
+"source": "catalog_store",
+"target": "catalog_store_get",
+"relation": "method",
+"confidence": "EXTRACTED",
+"source_file": "internal/catalog/store.go",
+"source_location": "L28"
+},
+{
+"source": "catalog_store",
+"target": "catalog_store_list",
+"relation": "method",
+"confidence": "EXTRACTED",
+"source_file": "internal/catalog/store.go",
+"source_location": "L24"
+},
+{
+"source": "catalog_store_get",
+"target": "catalog_product",
+"relation": "references",
+"confidence": "EXTRACTED",
+"source_file": "internal/catalog/store.go",
+"source_location": "L28"
+},
+{
+"source": "catalog_store_list",
+"target": "catalog_product",
+"relation": "references",
+"confidence": "EXTRACTED",
+"source_file": "internal/catalog/store.go",
+"source_location": "L24"
+},
+{
+"source": "cmd_server_main",
+"target": "cmd_server_main_envor",
+"relation": "contains",
+"confidence": "EXTRACTED",
+"source_file": "cmd/server/main.go",
+"source_location": "L58"
+},
+{
+"source": "cmd_server_main",
+"target": "cmd_server_main_main",
+"relation": "contains",
+"confidence": "EXTRACTED",
+"source_file": "cmd/server/main.go",
+"source_location": "L16"
+},
+{
+"source": "cmd_server_main",
+"target": "cmd_server_main_run",
+"relation": "contains",
+"confidence": "EXTRACTED",
+"source_file": "cmd/server/main.go",
+"source_location": "L24"
+},
+{
+"source": "cmd_server_main",
+"target": "go_pkg_catalog_internal_catalog",
+"relation": "imports_from",
+"confidence": "EXTRACTED",
+"source_file": "cmd/server/main.go",
+"source_location": "L12"
+},
+{
+"source": "cmd_server_main",
+"target": "go_pkg_catalog_internal_httpapi",
+"relation": "imports_from",
+"confidence": "EXTRACTED",
+"source_file": "cmd/server/main.go",
+"source_location": "L13"
+},
+{
+"source": "cmd_server_main",
+"target": "go_pkg_context",
+"relation": "imports_from",
+"confidence": "EXTRACTED",
+"source_file": "cmd/server/main.go",
+"source_location": "L4"
+},
+{
+"source": "cmd_server_main",
+"target": "go_pkg_log_slog",
+"relation": "imports_from",
+"confidence": "EXTRACTED",
+"source_file": "cmd/server/main.go",
+"source_location": "L5"
+},
+{
+"source": "cmd_server_main",
+"target": "go_pkg_net_http",
+"relation": "imports_from",
+"confidence": "EXTRACTED",
+"source_file": "cmd/server/main.go",
+"source_location": "L6"
+},
+{
+"source": "cmd_server_main",
+"target": "go_pkg_os",
+"relation": "imports_from",
+"confidence": "EXTRACTED",
+"source_file": "cmd/server/main.go",
+"source_location": "L7"
+},
+{
+"source": "cmd_server_main",
+"target": "go_pkg_os_signal",
+"relation": "imports_from",
+"confidence": "EXTRACTED",
+"source_file": "cmd/server/main.go",
+"source_location": "L8"
+},
+{
+"source": "cmd_server_main",
+"target": "go_pkg_syscall",
+"relation": "imports_from",
+"confidence": "EXTRACTED",
+"source_file": "cmd/server/main.go",
+"source_location": "L9"
+},
+{
+"source": "cmd_server_main",
+"target": "go_pkg_time",
+"relation": "imports_from",
+"confidence": "EXTRACTED",
+"source_file": "cmd/server/main.go",
+"source_location": "L10"
+},
+{
+"source": "cmd_server_main_main",
+"target": "cmd_server_main_run",
+"relation": "calls",
+"confidence": "EXTRACTED",
+"source_file": "cmd/server/main.go",
+"source_location": "L18"
+},
+{
+"source": "cmd_server_main_run",
+"target": "cmd_server_main_envor",
+"relation": "calls",
+"confidence": "EXTRACTED",
+"source_file": "cmd/server/main.go",
+"source_location": "L25"
+},
+{
+"source": "cmd_server_main_run",
+"target": "go_type_log_slog_logger",
+"relation": "references",
+"confidence": "EXTRACTED",
+"source_file": "cmd/server/main.go",
+"source_location": "L24"
+},
+{
+"source": "httpapi_errorresponse",
+"target": "httpapi_errorbody",
+"relation": "references",
+"confidence": "EXTRACTED",
+"source_file": "internal/httpapi/responses.go",
+"source_location": "L50"
+},
+{
+"source": "httpapi_handlers",
+"target": "go_type_catalog_internal_catalog_store",
+"relation": "references",
+"confidence": "EXTRACTED",
+"source_file": "internal/httpapi/handlers.go",
+"source_location": "L18"
+},
+{
+"source": "httpapi_handlers",
+"target": "httpapi_handlers_healthz",
+"relation": "method",
+"confidence": "EXTRACTED",
+"source_file": "internal/httpapi/handlers.go",
+"source_location": "L103"
+},
+{
+"source": "httpapi_handlers",
+"target": "httpapi_handlers_index",
+"relation": "method",
+"confidence": "EXTRACTED",
+"source_file": "internal/httpapi/handlers.go",
+"source_location": "L25"
+},
+{
+"source": "httpapi_handlers",
+"target": "httpapi_handlers_product",
+"relation": "method",
+"confidence": "EXTRACTED",
+"source_file": "internal/httpapi/handlers.go",
+"source_location": "L45"
+},
+{
+"source": "httpapi_handlers_healthz",
+"target": "go_type_net_http_request",
+"relation": "references",
+"confidence": "EXTRACTED",
+"source_file": "internal/httpapi/handlers.go",
+"source_location": "L103"
+},
+{
+"source": "httpapi_handlers_healthz",
+"target": "go_type_net_http_responsewriter",
+"relation": "references",
+"confidence": "EXTRACTED",
+"source_file": "internal/httpapi/handlers.go",
+"source_location": "L103"
+},
+{
+"source": "httpapi_handlers_healthz",
+"target": "internal_httpapi_responses_writejson",
+"relation": "calls",
+"confidence": "INFERRED",
+"source_file": "internal/httpapi/handlers.go",
+"source_location": "L104"
+},
+{
+"source": "httpapi_handlers_index",
+"target": "go_type_net_http_request",
+"relation": "references",
+"confidence": "EXTRACTED",
+"source_file": "internal/httpapi/handlers.go",
+"source_location": "L25"
+},
+{
+"source": "httpapi_handlers_index",
+"target": "go_type_net_http_responsewriter",
+"relation": "references",
+"confidence": "EXTRACTED",
+"source_file": "internal/httpapi/handlers.go",
+"source_location": "L25"
+},
+{
+"source": "httpapi_handlers_index",
+"target": "internal_httpapi_handlers_money",
+"relation": "calls",
+"confidence": "EXTRACTED",
+"source_file": "internal/httpapi/handlers.go",
+"source_location": "L37"
+},
+{
+"source": "httpapi_handlers_index",
+"target": "internal_httpapi_responses_writejson",
+"relation": "calls",
+"confidence": "INFERRED",
+"source_file": "internal/httpapi/handlers.go",
+"source_location": "L42"
+},
+{
+"source": "httpapi_handlers_product",
+"target": "go_type_net_http_request",
+"relation": "references",
+"confidence": "EXTRACTED",
+"source_file": "internal/httpapi/handlers.go",
+"source_location": "L45"
+},
+{
+"source": "httpapi_handlers_product",
+"target": "go_type_net_http_responsewriter",
+"relation": "references",
+"confidence": "EXTRACTED",
+"source_file": "internal/httpapi/handlers.go",
+"source_location": "L45"
+},
+{
+"source": "httpapi_handlers_product",
+"target": "internal_httpapi_handlers_money",
+"relation": "calls",
+"confidence": "EXTRACTED",
+"source_file": "internal/httpapi/handlers.go",
+"source_location": "L87"
+},
+{
+"source": "httpapi_handlers_product",
+"target": "internal_httpapi_responses_writeerror",
+"relation": "calls",
+"confidence": "INFERRED",
+"source_file": "internal/httpapi/handlers.go",
+"source_location": "L48"
+},
+{
+"source": "httpapi_handlers_product",
+"target": "internal_httpapi_responses_writejson",
+"relation": "calls",
+"confidence": "INFERRED",
+"source_file": "internal/httpapi/handlers.go",
+"source_location": "L100"
+},
+{
+"source": "httpapi_indexresponse",
+"target": "httpapi_productsummary",
+"relation": "references",
+"confidence": "EXTRACTED",
+"source_file": "internal/httpapi/responses.go",
+"source_location": "L25"
+},
+{
+"source": "httpapi_productresponse",
+"target": "httpapi_money",
+"relation": "references",
+"confidence": "EXTRACTED",
+"source_file": "internal/httpapi/responses.go",
+"source_location": "L38"
+},
+{
+"source": "httpapi_productsummary",
+"target": "httpapi_money",
+"relation": "references",
+"confidence": "EXTRACTED",
+"source_file": "internal/httpapi/responses.go",
+"source_location": "L18"
+},
+{
+"source": "httpapi_statusrecorder",
+"target": "go_type_net_http_responsewriter",
+"relation": "embeds",
+"confidence": "EXTRACTED",
+"source_file": "internal/httpapi/middleware.go",
+"source_location": "L11"
+},
+{
+"source": "httpapi_statusrecorder",
+"target": "httpapi_statusrecorder_unwrap",
+"relation": "method",
+"confidence": "EXTRACTED",
+"source_file": "internal/httpapi/middleware.go",
+"source_location": "L20"
+},
+{
+"source": "httpapi_statusrecorder",
+"target": "httpapi_statusrecorder_writeheader",
+"relation": "method",
+"confidence": "EXTRACTED",
+"source_file": "internal/httpapi/middleware.go",
+"source_location": "L15"
+},
+{
+"source": "httpapi_statusrecorder_unwrap",
+"target": "go_type_net_http_responsewriter",
+"relation": "references",
+"confidence": "EXTRACTED",
+"source_file": "internal/httpapi/middleware.go",
+"source_location": "L20"
+},
+{
+"source": "internal_catalog_pricing",
+"target": "catalog_currency",
+"relation": "contains",
+"confidence": "EXTRACTED",
+"source_file": "internal/catalog/pricing.go",
+"source_location": "L9"
+},
+{
+"source": "internal_catalog_pricing",
+"target": "go_pkg_fmt",
+"relation": "imports_from",
+"confidence": "EXTRACTED",
+"source_file": "internal/catalog/pricing.go",
+"source_location": "L4"
+},
+{
+"source": "internal_catalog_pricing",
+"target": "go_pkg_math",
+"relation": "imports_from",
+"confidence": "EXTRACTED",
+"source_file": "internal/catalog/pricing.go",
+"source_location": "L5"
+},
+{
+"source": "internal_catalog_pricing",
+"target": "go_pkg_strings",
+"relation": "imports_from",
+"confidence": "EXTRACTED",
+"source_file": "internal/catalog/pricing.go",
+"source_location": "L6"
+},
+{
+"source": "internal_catalog_pricing",
+"target": "internal_catalog_pricing_convert",
+"relation": "contains",
+"confidence": "EXTRACTED",
+"source_file": "internal/catalog/pricing.go",
+"source_location": "L43"
+},
+{
+"source": "internal_catalog_pricing",
+"target": "internal_catalog_pricing_parsecurrency",
+"relation": "contains",
+"confidence": "EXTRACTED",
+"source_file": "internal/catalog/pricing.go",
+"source_location": "L33"
+},
+{
+"source": "internal_catalog_pricing_convert",
+"target": "catalog_currency",
+"relation": "references",
+"confidence": "EXTRACTED",
+"source_file": "internal/catalog/pricing.go",
+"source_location": "L43"
+},
+{
+"source": "internal_catalog_pricing_parsecurrency",
+"target": "catalog_currency",
+"relation": "calls",
+"confidence": "EXTRACTED",
+"source_file": "internal/catalog/pricing.go",
+"source_location": "L34"
+},
+{
+"source": "internal_catalog_pricing_test",
+"target": "go_pkg_testing",
+"relation": "imports_from",
+"confidence": "EXTRACTED",
+"source_file": "internal/catalog/pricing_test.go",
+"source_location": "L3"
+},
+{
+"source": "internal_catalog_pricing_test",
+"target": "internal_catalog_pricing_test_testconvert",
+"relation": "contains",
+"confidence": "EXTRACTED",
+"source_file": "internal/catalog/pricing_test.go",
+"source_location": "L20"
+},
+{
+"source": "internal_catalog_pricing_test",
+"target": "internal_catalog_pricing_test_testparsecurrency",
+"relation": "contains",
+"confidence": "EXTRACTED",
+"source_file": "internal/catalog/pricing_test.go",
+"source_location": "L38"
+},
+{
+"source": "internal_catalog_pricing_test",
+"target": "internal_catalog_pricing_test_testunitpriceroundsdiscountdown",
+"relation": "contains",
+"confidence": "EXTRACTED",
+"source_file": "internal/catalog/pricing_test.go",
+"source_location": "L5"
+},
+{
+"source": "internal_catalog_pricing_test",
+"target": "internal_catalog_pricing_test_testunitpricewithoutdiscount",
+"relation": "contains",
+"confidence": "EXTRACTED",
+"source_file": "internal/catalog/pricing_test.go",
+"source_location": "L13"
+},
+{
+"source": "internal_catalog_pricing_test_testconvert",
+"target": "go_type_testing_t",
+"relation": "references",
+"confidence": "EXTRACTED",
+"source_file": "internal/catalog/pricing_test.go",
+"source_location": "L20"
+},
+{
+"source": "internal_catalog_pricing_test_testconvert",
+"target": "internal_catalog_pricing_convert",
+"relation": "calls",
+"confidence": "INFERRED",
+"source_file": "internal/catalog/pricing_test.go",
+"source_location": "L32"
+},
+{
+"source": "internal_catalog_pricing_test_testparsecurrency",
+"target": "go_type_testing_t",
+"relation": "references",
+"confidence": "EXTRACTED",
+"source_file": "internal/catalog/pricing_test.go",
+"source_location": "L38"
+},
+{
+"source": "internal_catalog_pricing_test_testparsecurrency",
+"target": "internal_catalog_pricing_parsecurrency",
+"relation": "calls",
+"confidence": "INFERRED",
+"source_file": "internal/catalog/pricing_test.go",
+"source_location": "L40"
+},
+{
+"source": "internal_catalog_pricing_test_testunitpriceroundsdiscountdown",
+"target": "catalog_product_unitprice",
+"relation": "calls",
+"confidence": "INFERRED",
+"source_file": "internal/catalog/pricing_test.go",
+"source_location": "L8"
+},
+{
+"source": "internal_catalog_pricing_test_testunitpriceroundsdiscountdown",
+"target": "go_type_testing_t",
+"relation": "references",
+"confidence": "EXTRACTED",
+"source_file": "internal/catalog/pricing_test.go",
+"source_location": "L5"
+},
+{
+"source": "internal_catalog_pricing_test_testunitpricewithoutdiscount",
+"target": "catalog_product_unitprice",
+"relation": "calls",
+"confidence": "INFERRED",
+"source_file": "internal/catalog/pricing_test.go",
+"source_location": "L15"
+},
+{
+"source": "internal_catalog_pricing_test_testunitpricewithoutdiscount",
+"target": "go_type_testing_t",
+"relation": "references",
+"confidence": "EXTRACTED",
+"source_file": "internal/catalog/pricing_test.go",
+"source_location": "L13"
+},
+{
+"source": "internal_catalog_product",
+"target": "catalog_apparelspecs",
+"relation": "contains",
+"confidence": "EXTRACTED",
+"source_file": "internal/catalog/product.go",
+"source_location": "L54"
+},
+{
+"source": "internal_catalog_product",
+"target": "catalog_bookspecs",
+"relation": "contains",
+"confidence": "EXTRACTED",
+"source_file": "internal/catalog/product.go",
+"source_location": "L46"
+},
+{
+"source": "internal_catalog_product",
+"target": "catalog_category",
+"relation": "contains",
+"confidence": "EXTRACTED",
+"source_file": "internal/catalog/product.go",
+"source_location": "L4"
+},
+{
+"source": "internal_catalog_product",
+"target": "catalog_laptopspecs",
+"relation": "contains",
+"confidence": "EXTRACTED",
+"source_file": "internal/catalog/product.go",
+"source_location": "L37"
+},
+{
+"source": "internal_catalog_product",
+"target": "catalog_product",
+"relation": "contains",
+"confidence": "EXTRACTED",
+"source_file": "internal/catalog/product.go",
+"source_location": "L15"
+},
+{
+"source": "internal_catalog_store",
+"target": "catalog_store",
+"relation": "contains",
+"confidence": "EXTRACTED",
+"source_file": "internal/catalog/store.go",
+"source_location": "L13"
+},
+{
+"source": "internal_catalog_store",
+"target": "go_pkg_cmp",
+"relation": "imports_from",
+"confidence": "EXTRACTED",
+"source_file": "internal/catalog/store.go",
+"source_location": "L4"
+},
+{
+"source": "internal_catalog_store",
+"target": "go_pkg_errors",
+"relation": "imports_from",
+"confidence": "EXTRACTED",
+"source_file": "internal/catalog/store.go",
+"source_location": "L5"
+},
+{
+"source": "internal_catalog_store",
+"target": "go_pkg_slices",
+"relation": "imports_from",
+"confidence": "EXTRACTED",
+"source_file": "internal/catalog/store.go",
+"source_location": "L6"
+},
+{
+"source": "internal_catalog_store",
+"target": "internal_catalog_store_newstore",
+"relation": "contains",
+"confidence": "EXTRACTED",
+"source_file": "internal/catalog/store.go",
+"source_location": "L17"
+},
+{
+"source": "internal_catalog_store",
+"target": "internal_catalog_store_seedproducts",
+"relation": "contains",
+"confidence": "EXTRACTED",
+"source_file": "internal/catalog/store.go",
+"source_location": "L38"
+},
+{
+"source": "internal_catalog_store_newstore",
+"target": "catalog_product",
+"relation": "references",
+"confidence": "EXTRACTED",
+"source_file": "internal/catalog/store.go",
+"source_location": "L17"
+},
+{
+"source": "internal_catalog_store_newstore",
+"target": "catalog_store",
+"relation": "references",
+"confidence": "EXTRACTED",
+"source_file": "internal/catalog/store.go",
+"source_location": "L17"
+},
+{
+"source": "internal_catalog_store_seedproducts",
+"target": "catalog_product",
+"relation": "references",
+"confidence": "EXTRACTED",
+"source_file": "internal/catalog/store.go",
+"source_location": "L38"
+},
+{
+"source": "internal_httpapi_handlers",
+"target": "go_pkg_catalog_internal_catalog",
+"relation": "imports_from",
+"confidence": "EXTRACTED",
+"source_file": "internal/httpapi/handlers.go",
+"source_location": "L9"
+},
+{
+"source": "internal_httpapi_handlers",
+"target": "go_pkg_errors",
+"relation": "imports_from",
+"confidence": "EXTRACTED",
+"source_file": "internal/httpapi/handlers.go",
+"source_location": "L4"
+},
+{
+"source": "internal_httpapi_handlers",
+"target": "go_pkg_fmt",
+"relation": "imports_from",
+"confidence": "EXTRACTED",
+"source_file": "internal/httpapi/handlers.go",
+"source_location": "L5"
+},
+{
+"source": "internal_httpapi_handlers",
+"target": "go_pkg_net_http",
+"relation": "imports_from",
+"confidence": "EXTRACTED",
+"source_file": "internal/httpapi/handlers.go",
+"source_location": "L6"
+},
+{
+"source": "internal_httpapi_handlers",
+"target": "go_pkg_strconv",
+"relation": "imports_from",
+"confidence": "EXTRACTED",
+"source_file": "internal/httpapi/handlers.go",
+"source_location": "L7"
+},
+{
+"source": "internal_httpapi_handlers",
+"target": "httpapi_handlers",
+"relation": "contains",
+"confidence": "EXTRACTED",
+"source_file": "internal/httpapi/handlers.go",
+"source_location": "L17"
+},
+{
+"source": "internal_httpapi_handlers",
+"target": "internal_httpapi_handlers_money",
+"relation": "contains",
+"confidence": "EXTRACTED",
+"source_file": "internal/httpapi/handlers.go",
+"source_location": "L21"
+},
+{
+"source": "internal_httpapi_handlers_money",
+"target": "go_type_catalog_internal_catalog_currency",
+"relation": "references",
+"confidence": "EXTRACTED",
+"source_file": "internal/httpapi/handlers.go",
+"source_location": "L21"
+},
+{
+"source": "internal_httpapi_handlers_money",
+"target": "httpapi_money",
+"relation": "references",
+"confidence": "EXTRACTED",
+"source_file": "internal/httpapi/handlers.go",
+"source_location": "L21"
+},
+{
+"source": "internal_httpapi_handlers_test",
+"target": "go_pkg_catalog_internal_catalog",
+"relation": "imports_from",
+"confidence": "EXTRACTED",
+"source_file": "internal/httpapi/handlers_test.go",
+"source_location": "L11"
+},
+{
+"source": "internal_httpapi_handlers_test",
+"target": "go_pkg_encoding_json",
+"relation": "imports_from",
+"confidence": "EXTRACTED",
+"source_file": "internal/httpapi/handlers_test.go",
+"source_location": "L4"
+},
+{
+"source": "internal_httpapi_handlers_test",
+"target": "go_pkg_io",
+"relation": "imports_from",
+"confidence": "EXTRACTED",
+"source_file": "internal/httpapi/handlers_test.go",
+"source_location": "L5"
+},
+{
+"source": "internal_httpapi_handlers_test",
+"target": "go_pkg_log_slog",
+"relation": "imports_from",
+"confidence": "EXTRACTED",
+"source_file": "internal/httpapi/handlers_test.go",
+"source_location": "L6"
+},
+{
+"source": "internal_httpapi_handlers_test",
+"target": "go_pkg_net_http",
+"relation": "imports_from",
+"confidence": "EXTRACTED",
+"source_file": "internal/httpapi/handlers_test.go",
+"source_location": "L7"
+},
+{
+"source": "internal_httpapi_handlers_test",
+"target": "go_pkg_net_http_httptest",
+"relation": "imports_from",
+"confidence": "EXTRACTED",
+"source_file": "internal/httpapi/handlers_test.go",
+"source_location": "L8"
+},
+{
+"source": "internal_httpapi_handlers_test",
+"target": "go_pkg_testing",
+"relation": "imports_from",
+"confidence": "EXTRACTED",
+"source_file": "internal/httpapi/handlers_test.go",
+"source_location": "L9"
+},
+{
+"source": "internal_httpapi_handlers_test",
+"target": "internal_httpapi_handlers_test_getjson",
+"relation": "contains",
+"confidence": "EXTRACTED",
+"source_file": "internal/httpapi/handlers_test.go",
+"source_location": "L22"
+},
+{
+"source": "internal_httpapi_handlers_test",
+"target": "internal_httpapi_handlers_test_newtestserver",
+"relation": "contains",
+"confidence": "EXTRACTED",
+"source_file": "internal/httpapi/handlers_test.go",
+"source_location": "L14"
+},
+{
+"source": "internal_httpapi_handlers_test",
+"target": "internal_httpapi_handlers_test_testindex",
+"relation": "contains",
+"confidence": "EXTRACTED",
+"source_file": "internal/httpapi/handlers_test.go",
+"source_location": "L39"
+},
+{
+"source": "internal_httpapi_handlers_test",
+"target": "internal_httpapi_handlers_test_testproduct",
+"relation": "contains",
+"confidence": "EXTRACTED",
+"source_file": "internal/httpapi/handlers_test.go",
+"source_location": "L56"
+},
+{
+"source": "internal_httpapi_handlers_test",
+"target": "internal_httpapi_handlers_test_testproducterrors",
+"relation": "contains",
+"confidence": "EXTRACTED",
+"source_file": "internal/httpapi/handlers_test.go",
+"source_location": "L102"
+},
+{
+"source": "internal_httpapi_handlers_test",
+"target": "internal_httpapi_handlers_test_testrouting",
+"relation": "contains",
+"confidence": "EXTRACTED",
+"source_file": "internal/httpapi/handlers_test.go",
+"source_location": "L130"
+},
+{
+"source": "internal_httpapi_handlers_test_getjson",
+"target": "go_type_net_http_httptest_server",
+"relation": "references",
+"confidence": "EXTRACTED",
+"source_file": "internal/httpapi/handlers_test.go",
+"source_location": "L22"
+},
+{
+"source": "internal_httpapi_handlers_test_getjson",
+"target": "go_type_testing_t",
+"relation": "references",
+"confidence": "EXTRACTED",
+"source_file": "internal/httpapi/handlers_test.go",
+"source_location": "L22"
+},
+{
+"source": "internal_httpapi_handlers_test_newtestserver",
+"target": "go_type_net_http_httptest_server",
+"relation": "references",
+"confidence": "EXTRACTED",
+"source_file": "internal/httpapi/handlers_test.go",
+"source_location": "L14"
+},
+{
+"source": "internal_httpapi_handlers_test_newtestserver",
+"target": "go_type_testing_t",
+"relation": "references",
+"confidence": "EXTRACTED",
+"source_file": "internal/httpapi/handlers_test.go",
+"source_location": "L14"
+},
+{
+"source": "internal_httpapi_handlers_test_newtestserver",
+"target": "internal_httpapi_router_newrouter",
+"relation": "calls",
+"confidence": "INFERRED",
+"source_file": "internal/httpapi/handlers_test.go",
+"source_location": "L17"
+},
+{
+"source": "internal_httpapi_handlers_test_testindex",
+"target": "go_type_testing_t",
+"relation": "references",
+"confidence": "EXTRACTED",
+"source_file": "internal/httpapi/handlers_test.go",
+"source_location": "L39"
+},
+{
+"source": "internal_httpapi_handlers_test_testindex",
+"target": "internal_httpapi_handlers_test_getjson",
+"relation": "calls",
+"confidence": "EXTRACTED",
+"source_file": "internal/httpapi/handlers_test.go",
+"source_location": "L43"
+},
+{
+"source": "internal_httpapi_handlers_test_testindex",
+"target": "internal_httpapi_handlers_test_newtestserver",
+"relation": "calls",
+"confidence": "EXTRACTED",
+"source_file": "internal/httpapi/handlers_test.go",
+"source_location": "L40"
+},
+{
+"source": "internal_httpapi_handlers_test_testproduct",
+"target": "go_type_testing_t",
+"relation": "references",
+"confidence": "EXTRACTED",
+"source_file": "internal/httpapi/handlers_test.go",
+"source_location": "L56"
+},
+{
+"source": "internal_httpapi_handlers_test_testproduct",
+"target": "internal_httpapi_handlers_test_getjson",
+"relation": "calls",
+"confidence": "EXTRACTED",
+"source_file": "internal/httpapi/handlers_test.go",
+"source_location": "L61"
+},
+{
+"source": "internal_httpapi_handlers_test_testproduct",
+"target": "internal_httpapi_handlers_test_newtestserver",
+"relation": "calls",
+"confidence": "EXTRACTED",
+"source_file": "internal/httpapi/handlers_test.go",
+"source_location": "L57"
+},
+{
+"source": "internal_httpapi_handlers_test_testproducterrors",
+"target": "go_type_testing_t",
+"relation": "references",
+"confidence": "EXTRACTED",
+"source_file": "internal/httpapi/handlers_test.go",
+"source_location": "L102"
+},
+{
+"source": "internal_httpapi_handlers_test_testproducterrors",
+"target": "internal_httpapi_handlers_test_getjson",
+"relation": "calls",
+"confidence": "EXTRACTED",
+"source_file": "internal/httpapi/handlers_test.go",
+"source_location": "L122"
+},
+{
+"source": "internal_httpapi_handlers_test_testproducterrors",
+"target": "internal_httpapi_handlers_test_newtestserver",
+"relation": "calls",
+"confidence": "EXTRACTED",
+"source_file": "internal/httpapi/handlers_test.go",
+"source_location": "L103"
+},
+{
+"source": "internal_httpapi_handlers_test_testrouting",
+"target": "go_type_testing_t",
+"relation": "references",
+"confidence": "EXTRACTED",
+"source_file": "internal/httpapi/handlers_test.go",
+"source_location": "L130"
+},
+{
+"source": "internal_httpapi_handlers_test_testrouting",
+"target": "internal_httpapi_handlers_test_getjson",
+"relation": "calls",
+"confidence": "EXTRACTED",
+"source_file": "internal/httpapi/handlers_test.go",
+"source_location": "L134"
+},
+{
+"source": "internal_httpapi_handlers_test_testrouting",
+"target": "internal_httpapi_handlers_test_newtestserver",
+"relation": "calls",
+"confidence": "EXTRACTED",
+"source_file": "internal/httpapi/handlers_test.go",
+"source_location": "L131"
+},
+{
+"source": "internal_httpapi_middleware",
+"target": "go_pkg_log_slog",
+"relation": "imports_from",
+"confidence": "EXTRACTED",
+"source_file": "internal/httpapi/middleware.go",
+"source_location": "L4"
+},
+{
+"source": "internal_httpapi_middleware",
+"target": "go_pkg_net_http",
+"relation": "imports_from",
+"confidence": "EXTRACTED",
+"source_file": "internal/httpapi/middleware.go",
+"source_location": "L5"
+},
+{
+"source": "internal_httpapi_middleware",
+"target": "go_pkg_runtime_debug",
+"relation": "imports_from",
+"confidence": "EXTRACTED",
+"source_file": "internal/httpapi/middleware.go",
+"source_location": "L6"
+},
+{
+"source": "internal_httpapi_middleware",
+"target": "go_pkg_time",
+"relation": "imports_from",
+"confidence": "EXTRACTED",
+"source_file": "internal/httpapi/middleware.go",
+"source_location": "L7"
+},
+{
+"source": "internal_httpapi_middleware",
+"target": "httpapi_statusrecorder",
+"relation": "contains",
+"confidence": "EXTRACTED",
+"source_file": "internal/httpapi/middleware.go",
+"source_location": "L10"
+},
+{
+"source": "internal_httpapi_middleware",
+"target": "internal_httpapi_middleware_logrequests",
+"relation": "contains",
+"confidence": "EXTRACTED",
+"source_file": "internal/httpapi/middleware.go",
+"source_location": "L27"
+},
+{
+"source": "internal_httpapi_middleware",
+"target": "internal_httpapi_middleware_recoverpanics",
+"relation": "contains",
+"confidence": "EXTRACTED",
+"source_file": "internal/httpapi/middleware.go",
+"source_location": "L41"
+},
+{
+"source": "internal_httpapi_middleware_logrequests",
+"target": "go_type_log_slog_logger",
+"relation": "references",
+"confidence": "EXTRACTED",
+"source_file": "internal/httpapi/middleware.go",
+"source_location": "L27"
+},
+{
+"source": "internal_httpapi_middleware_logrequests",
+"target": "go_type_net_http_handler",
+"relation": "references",
+"confidence": "EXTRACTED",
+"source_file": "internal/httpapi/middleware.go",
+"source_location": "L27"
+},
+{
+"source": "internal_httpapi_middleware_recoverpanics",
+"target": "go_type_log_slog_logger",
+"relation": "references",
+"confidence": "EXTRACTED",
+"source_file": "internal/httpapi/middleware.go",
+"source_location": "L41"
+},
+{
+"source": "internal_httpapi_middleware_recoverpanics",
+"target": "go_type_net_http_handler",
+"relation": "references",
+"confidence": "EXTRACTED",
+"source_file": "internal/httpapi/middleware.go",
+"source_location": "L41"
+},
+{
+"source": "internal_httpapi_middleware_recoverpanics",
+"target": "internal_httpapi_responses_writeerror",
+"relation": "calls",
+"confidence": "INFERRED",
+"source_file": "internal/httpapi/middleware.go",
+"source_location": "L52"
+},
+{
+"source": "internal_httpapi_responses",
+"target": "go_pkg_encoding_json",
+"relation": "imports_from",
+"confidence": "EXTRACTED",
+"source_file": "internal/httpapi/responses.go",
+"source_location": "L4"
+},
+{
+"source": "internal_httpapi_responses",
+"target": "go_pkg_net_http",
+"relation": "imports_from",
+"confidence": "EXTRACTED",
+"source_file": "internal/httpapi/responses.go",
+"source_location": "L5"
+},
+{
+"source": "internal_httpapi_responses",
+"target": "httpapi_errorbody",
+"relation": "contains",
+"confidence": "EXTRACTED",
+"source_file": "internal/httpapi/responses.go",
+"source_location": "L53"
+},
+{
+"source": "internal_httpapi_responses",
+"target": "httpapi_errorresponse",
+"relation": "contains",
+"confidence": "EXTRACTED",
+"source_file": "internal/httpapi/responses.go",
+"source_location": "L49"
+},
+{
+"source": "internal_httpapi_responses",
+"target": "httpapi_healthresponse",
+"relation": "contains",
+"confidence": "EXTRACTED",
+"source_file": "internal/httpapi/responses.go",
+"source_location": "L45"
+},
+{
+"source": "internal_httpapi_responses",
+"target": "httpapi_indexresponse",
+"relation": "contains",
+"confidence": "EXTRACTED",
+"source_file": "internal/httpapi/responses.go",
+"source_location": "L23"
+},
+{
+"source": "internal_httpapi_responses",
+"target": "httpapi_money",
+"relation": "contains",
+"confidence": "EXTRACTED",
+"source_file": "internal/httpapi/responses.go",
+"source_location": "L8"
+},
+{
+"source": "internal_httpapi_responses",
+"target": "httpapi_productresponse",
+"relation": "contains",
+"confidence": "EXTRACTED",
+"source_file": "internal/httpapi/responses.go",
+"source_location": "L28"
+},
+{
+"source": "internal_httpapi_responses",
+"target": "httpapi_productsummary",
+"relation": "contains",
+"confidence": "EXTRACTED",
+"source_file": "internal/httpapi/responses.go",
+"source_location": "L13"
+},
+{
+"source": "internal_httpapi_responses",
+"target": "internal_httpapi_responses_writeerror",
+"relation": "contains",
+"confidence": "EXTRACTED",
+"source_file": "internal/httpapi/responses.go",
+"source_location": "L65"
+},
+{
+"source": "internal_httpapi_responses",
+"target": "internal_httpapi_responses_writejson",
+"relation": "contains",
+"confidence": "EXTRACTED",
+"source_file": "internal/httpapi/responses.go",
+"source_location": "L58"
+},
+{
+"source": "internal_httpapi_responses_writeerror",
+"target": "go_type_net_http_responsewriter",
+"relation": "references",
+"confidence": "EXTRACTED",
+"source_file": "internal/httpapi/responses.go",
+"source_location": "L65"
+},
+{
+"source": "internal_httpapi_responses_writeerror",
+"target": "internal_httpapi_responses_writejson",
+"relation": "calls",
+"confidence": "EXTRACTED",
+"source_file": "internal/httpapi/responses.go",
+"source_location": "L66"
+},
+{
+"source": "internal_httpapi_responses_writejson",
+"target": "go_type_net_http_responsewriter",
+"relation": "references",
+"confidence": "EXTRACTED",
+"source_file": "internal/httpapi/responses.go",
+"source_location": "L58"
+},
+{
+"source": "internal_httpapi_router",
+"target": "go_pkg_catalog_internal_catalog",
+"relation": "imports_from",
+"confidence": "EXTRACTED",
+"source_file": "internal/httpapi/router.go",
+"source_location": "L7"
+},
+{
+"source": "internal_httpapi_router",
+"target": "go_pkg_log_slog",
+"relation": "imports_from",
+"confidence": "EXTRACTED",
+"source_file": "internal/httpapi/router.go",
+"source_location": "L4"
+},
+{
+"source": "internal_httpapi_router",
+"target": "go_pkg_net_http",
+"relation": "imports_from",
+"confidence": "EXTRACTED",
+"source_file": "internal/httpapi/router.go",
+"source_location": "L5"
+},
+{
+"source": "internal_httpapi_router",
+"target": "internal_httpapi_router_newrouter",
+"relation": "contains",
+"confidence": "EXTRACTED",
+"source_file": "internal/httpapi/router.go",
+"source_location": "L11"
+},
+{
+"source": "internal_httpapi_router_newrouter",
+"target": "go_type_catalog_internal_catalog_store",
+"relation": "references",
+"confidence": "EXTRACTED",
+"source_file": "internal/httpapi/router.go",
+"source_location": "L11"
+},
+{
+"source": "internal_httpapi_router_newrouter",
+"target": "go_type_log_slog_logger",
+"relation": "references",
+"confidence": "EXTRACTED",
+"source_file": "internal/httpapi/router.go",
+"source_location": "L11"
+},
+{
+"source": "internal_httpapi_router_newrouter",
+"target": "go_type_net_http_handler",
+"relation": "references",
+"confidence": "EXTRACTED",
+"source_file": "internal/httpapi/router.go",
+"source_location": "L11"
+},
+{
+"source": "internal_httpapi_router_newrouter",
+"target": "httpapi_handlers_healthz",
+"relation": "indirect_call",
+"confidence": "INFERRED",
+"source_file": "internal/httpapi/router.go",
+"source_location": "L17"
+},
+{
+"source": "internal_httpapi_router_newrouter",
+"target": "httpapi_handlers_index",
+"relation": "indirect_call",
+"confidence": "INFERRED",
+"source_file": "internal/httpapi/router.go",
+"source_location": "L15"
+},
+{
+"source": "internal_httpapi_router_newrouter",
+"target": "httpapi_handlers_product",
+"relation": "indirect_call",
+"confidence": "INFERRED",
+"source_file": "internal/httpapi/router.go",
+"source_location": "L16"
+},
+{
+"source": "internal_httpapi_router_newrouter",
+"target": "internal_httpapi_middleware_logrequests",
+"relation": "calls",
+"confidence": "INFERRED",
+"source_file": "internal/httpapi/router.go",
+"source_location": "L19"
+},
+{
+"source": "internal_httpapi_router_newrouter",
+"target": "internal_httpapi_middleware_recoverpanics",
+"relation": "calls",
+"confidence": "INFERRED",
+"source_file": "internal/httpapi/router.go",
+"source_location": "L19"
+}
+]
+}

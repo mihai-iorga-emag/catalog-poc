@@ -1,0 +1,13 @@
+{
+ "id": "e6f3512040a5f85f757de1cb2d827f6c",
+ "name": "catalog-poc local",
+ "values": [
+  {
+   "key": "baseUrl",
+   "value": "http://127.0.0.1:8080",
+   "enabled": true,
+   "type": "default"
+  }
+ ],
+ "_postman_variable_scope": "environment"
+}

@@ -1,0 +1,55 @@
+{
+ "hideUnresolved": true,
+ "showOrphans": true,
+ "colorGroups": [
+  {
+   "query": "path:project/",
+   "color": {
+    "a": 1,
+    "rgb": 5017078
+   }
+  },
+  {
+   "query": "path:architecture/",
+   "color": {
+    "a": 1,
+    "rgb": 4176208
+   }
+  },
+  {
+   "query": "path:domain/",
+   "color": {
+    "a": 1,
+    "rgb": 15763518
+   }
+  },
+  {
+   "query": "path:api/",
+   "color": {
+    "a": 1,
+    "rgb": 12356863
+   }
+  },
+  {
+   "query": "path:quality/",
+   "color": {
+    "a": 1,
+    "rgb": 14922561
+   }
+  },
+  {
+   "query": "path:operations/",
+   "color": {
+    "a": 1,
+    "rgb": 16218298
+   }
+  },
+  {
+   "query": "path:references/",
+   "color": {
+    "a": 1,
+    "rgb": 3786191
+   }
+  }
+ ]
+}
