@@ -1,0 +1,184 @@
+{
+ "info": {
+  "_postman_id": "ccdfd094de78d5b0c07c302a35f32fae",
+  "name": "catalog-poc",
+  "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+ },
+ "item": [
+  {
+   "name": "health",
+   "item": [
+    {
+     "id": "0a32075ddda662a3a40d6e4b94a14c9b",
+     "name": "Returns a static health status",
+     "request": {
+      "method": "GET",
+      "url": {
+       "raw": "{{baseUrl}}/healthz",
+       "host": [
+        "{{baseUrl}}"
+       ],
+       "path": [
+        "healthz"
+       ],
+       "variable": [],
+       "query": []
+      },
+      "description": "Returns HTTP 200 with a JSON body {\"status\":\"ok\"}. The handler reads no request input and does not touch the catalog store. No calculation, conversion or rounding happens. The response has Content-Type application/json; charset=utf-8.",
+      "header": [
+       {
+        "key": "Accept",
+        "value": "application/json"
+       }
+      ]
+     },
+     "event": [
+      {
+       "listen": "test",
+       "script": {
+        "type": "text/javascript",
+        "exec": [
+         "pm.test('status is 200', () => pm.response.to.have.status(200));",
+         "pm.test('required fields are present', () => { const b = pm.response.json(); [\"status\"].forEach(k => pm.expect(b).to.have.property(k)); });"
+        ]
+       }
+      }
+     ],
+     "response": []
+    }
+   ]
+  },
+  {
+   "name": "products",
+   "item": [
+    {
+     "id": "b0460ca0676f32df4b713e53d1eaecf7",
+     "name": "Returns the list of all catalog products",
+     "request": {
+      "method": "GET",
+      "url": {
+       "raw": "{{baseUrl}}/",
+       "host": [
+        "{{baseUrl}}"
+       ],
+       "path": [
+        ""
+       ],
+       "variable": [],
+       "query": []
+      },
+      "description": "Returns a count and a summary of every product in the catalog, ordered by ID. Each price is the unit price after discount, computed in RON bani with integer division that rounds down. It is then converted to RON, divided by 100 and rounded half away from zero to 2 decimals. in_stock is true when stock is above 0.",
+      "header": [
+       {
+        "key": "Accept",
+        "value": "application/json"
+       }
+      ]
+     },
+     "event": [
+      {
+       "listen": "test",
+       "script": {
+        "type": "text/javascript",
+        "exec": [
+         "pm.test('status is 200', () => pm.response.to.have.status(200));",
+         "pm.test('required fields are present', () => { const b = pm.response.json(); [\"count\", \"products\"].forEach(k => pm.expect(b).to.have.property(k)); });"
+        ]
+       }
+      }
+     ],
+     "response": []
+    },
+    {
+     "id": "692eb79488c70daac1851f5269bfbb2b",
+     "name": "Returns one product with prices converted for a quantity",
+     "request": {
+      "method": "GET",
+      "url": {
+       "raw": "{{baseUrl}}/products/:id",
+       "host": [
+        "{{baseUrl}}"
+       ],
+       "path": [
+        "products",
+        ":id"
+       ],
+       "variable": [
+        {
+         "key": "id",
+         "value": "1",
+         "description": "Product ID. If it is not an integer or is below 1, the handler returns 400 invalid_id."
+        }
+       ],
+       "query": [
+        {
+         "key": "currency",
+         "value": "RON",
+         "description": "Currency for all returned amounts. Letter case does not matter and surrounding whitespace is trimmed. An empty value means RON. Any other value returns 400 invalid_currency.",
+         "disabled": true
+        },
+        {
+         "key": "qty",
+         "value": "1",
+         "description": "Quantity used for the total and the availability check. An empty value means 1. A non-integer or out-of-range value returns 400 invalid_qty.",
+         "disabled": true
+        }
+       ]
+      },
+      "description": "Returns the catalog product with its unit price, total for the requested quantity, stock and availability (stock >= qty). Prices are kept in RON bani; the unit price is the list price minus the discount, rounded down by integer division. The total is computed in bani as unit price times qty, and only then converted. Each amount is converted separately by Convert with fixed rates and rounded half away from zero, to 2 decimals for RON and EUR and to 0 for HUF. When the product is discounted, the converted list price and discount percent are also included.",
+      "header": [
+       {
+        "key": "Accept",
+        "value": "application/json"
+       }
+      ]
+     },
+     "event": [
+      {
+       "listen": "test",
+       "script": {
+        "type": "text/javascript",
+        "exec": [
+         "pm.test('status is 200', () => pm.response.to.have.status(200));",
+         "pm.test('required fields are present', () => { const b = pm.response.json(); [\"available\", \"category\", \"description\", \"id\", \"name\", \"quantity\", \"rating\", \"slug\", \"specs\", \"stock\", \"total\", \"unit_price\"].forEach(k => pm.expect(b).to.have.property(k)); });"
+        ]
+       }
+      }
+     ],
+     "response": []
+    },
+    {
+     "id": "c7223a6991d818c48453134302af3b75",
+     "name": "Returns one product with prices converted for a quantity (400)",
+     "request": {
+      "method": "GET",
+      "header": [],
+      "url": {
+       "raw": "{{baseUrl}}/products/nimbus-14-laptop",
+       "host": [
+        "{{baseUrl}}"
+       ],
+       "path": [
+        "products",
+        "nimbus-14-laptop"
+       ]
+      }
+     },
+     "event": [
+      {
+       "listen": "test",
+       "script": {
+        "type": "text/javascript",
+        "exec": [
+         "pm.test('status is 400', () => pm.response.to.have.status(400));"
+        ]
+       }
+      }
+     ],
+     "response": []
+    }
+   ]
+  }
+ ],
+ "variable": []
+}

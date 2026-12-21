@@ -1,0 +1,124 @@
+[
+ {
+  "id": "project/quick-start",
+  "title": "Quick start",
+  "category": "project",
+  "priority": 1,
+  "source_refs": [
+   "Dockerfile",
+   "Makefile",
+   "README.md",
+   "cmd/server/main.go",
+   "go.mod",
+   "internal/httpapi/router.go"
+  ],
+  "depends_on": [],
+  "tokens": 391
+ },
+ {
+  "id": "architecture/request-flow",
+  "title": "Structure and request flow",
+  "category": "architecture",
+  "priority": 2,
+  "source_refs": [
+   "cmd/server/main.go",
+   "internal/httpapi/handlers.go",
+   "internal/httpapi/router.go"
+  ],
+  "depends_on": [
+   "project/quick-start"
+  ],
+  "tokens": 1242
+ },
+ {
+  "id": "domain/rules",
+  "title": "Business rules",
+  "category": "domain",
+  "priority": 3,
+  "source_refs": [
+   "internal/catalog/pricing.go",
+   "internal/catalog/product.go",
+   "internal/httpapi/handlers.go"
+  ],
+  "depends_on": [
+   "architecture/request-flow"
+  ],
+  "tokens": 1090
+ },
+ {
+  "id": "api/errors",
+  "title": "Error model",
+  "category": "api",
+  "priority": 3,
+  "source_refs": [
+   "internal/httpapi/handlers.go",
+   "internal/httpapi/middleware.go",
+   "internal/httpapi/responses.go",
+   "internal/httpapi/router.go"
+  ],
+  "depends_on": [
+   "architecture/request-flow"
+  ],
+  "tokens": 876
+ },
+ {
+  "id": "api/endpoints",
+  "title": "Endpoints",
+  "category": "api",
+  "priority": 3,
+  "source_refs": [
+   "internal/httpapi/router.go"
+  ],
+  "depends_on": [
+   "api/errors"
+  ],
+  "tokens": 1528
+ },
+ {
+  "id": "operations/setup",
+  "title": "Configuration, testing and shipping",
+  "category": "operations",
+  "priority": 4,
+  "source_refs": [
+   "Dockerfile",
+   "Makefile",
+   "README.md",
+   "cmd/server/main.go",
+   "go.mod"
+  ],
+  "depends_on": [
+   "project/quick-start"
+  ],
+  "tokens": 758
+ },
+ {
+  "id": "quality/changes",
+  "title": "Changing the service safely",
+  "category": "quality",
+  "priority": 4,
+  "source_refs": [
+   "Dockerfile",
+   "Makefile",
+   "README.md",
+   "internal/catalog/pricing_test.go",
+   "internal/httpapi/handlers.go",
+   "internal/httpapi/handlers_test.go"
+  ],
+  "depends_on": [
+   "domain/rules",
+   "operations/setup"
+  ],
+  "tokens": 1106
+ },
+ {
+  "id": "references/symbols",
+  "title": "Most used symbols",
+  "category": "references",
+  "priority": 5,
+  "source_refs": [],
+  "depends_on": [
+   "architecture/request-flow"
+  ],
+  "tokens": 666
+ }
+]
